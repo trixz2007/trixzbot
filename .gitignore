@@ -1,0 +1,7 @@
+*.db
+*.db-shm
+*.db-wal
+config.json
+__pycache__/
+Thumbs.db
+.DS_Store

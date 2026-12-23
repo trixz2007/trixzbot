@@ -21,30 +21,41 @@
 
 ## What it does
 
-Trixzbot runs on Twitch out of the box, free. Everything is managed from one clean local control panel, and your settings, logins and viewers all live on your own computer — never on anyone else's server.
+Trixzbot is one program that replaces a whole shelf of stream tools — chatbot, points economy, games, moderation, alerts, song requests, clips, a Stream Deck and more. It runs on **Twitch out of the box, free**, and everything is managed from one clean local control panel. Your settings, logins and viewers all live on **your own computer** — never on anyone else's server.
 
-### Free
+- 🖥️ **One app, no install** — a single `.exe`, no Python or setup; everything saves next to it
+- 🔒 **Your data stays yours** — logins and viewer data never leave your PC, with daily automatic backups
+- 🎨 **Looks right everywhere** — a modern control panel with themes, and a display-scale option so it looks the same on a 1080p screen or a 4K one
+- 📱 **Use it from your phone** — run the full panel on your phone over your home Wi-Fi and add it to your home screen
 
-- **Chat** — custom commands, timers, auto replies, quotes, and a full variable system (`@user@`, `@points@`, `@rank@`, and many more)
-- **Community** — points and ranks, viewer profiles and stats, the General command pack, raffles, polls, bets, and song requests
-- **Stream** — follow / sub / cheer / raid alerts
-- **OBS & overlays** — scene control, sounds, and live overlay text files
-- **Import** your users, points, commands and timers from Onibot, Streamlabs Chatbot, StreamElements, DeepBot and more
-- **Themes** — Dark Purple and Light Gray
-- **Daily automatic backups** of your data
+### Free (Twitch)
+
+- **Chat & scripting** — custom commands, timers, auto replies, quotes, and a full variable system: `@user@`, `@points@`, `@rank@`, `@uptime@`, random replies, math and logic (`@calc@`, `@if@`), web lookups (`@customapi@`) and more
+- **Community** — a loyalty points economy with banking, automatic viewer ranks, viewer profiles & stats, the General command pack, and raffles, polls & prediction bets
+- **Song requests** — a YouTube request queue your viewers help control
+- **Alerts** — follow / sub / cheer / raid notifications, plus live overlay text files for OBS
+- **OBS & sounds** — scene and source control, and a sound board with per-sound volume
+- **Import** your users, points, commands and timers from Streamlabs Chatbot, StreamElements, DeepBot, Streamer.bot or any CSV
+- **Themes**, and **daily automatic backups** of your data
 
 ### Premium (VIP)
 
 Unlock with a license key:
 
-- **Moderation** — banned words, link, caps and spam filters with per-role exemptions
-- **All viewer games** — coin flip, gamble, slots, heist, and the rest of the pack — plus viewer queues
-- **Song copyright screening** for requests
+- **More platforms** — Kick, YouTube and Discord chat, with Super Chats counted as donations
+- **Social Stream Ninja** — pull in chat from TikTok, Instagram, Facebook, Trovo and 30+ more, so commands, points and moderation work there too
+- **Moderation** — banned-word, link, caps and spam filters with per-role exemptions, plus follow-bot raid protection
+- **All chat games + viewer queues** — slots, gamble, coinflip, dice, blackjack, fight, steal, heist, a spinning prize wheel and more — each with **customizable win / lose / jackpot messages**
+- **Donations** from Streamlabs, StreamElements and YouTube Super Chats, matched to your viewers, with on-screen alerts
+- **Clips & replays** — save hype moments from OBS, play them on stream, and share them as a link (native Twitch clip or a YouTube upload) — plus **vertical 9:16 clips** for TikTok/Shorts via the Aitum Vertical plugin
+- **Overlays** — alert widgets and animated goal bars (tips / subs / follows / bits)
+- **Rich Discord posting** — separate channels for commands, posts, embeds and announcements, and rich embeds from any command (`@discordembed@`)
 - **Raid manager** and a **Twitch ad scheduler**
-- **Donations** from Streamlabs, StreamElements and YouTube Super Chats, matched to your viewers
-- **Hype-clip replays**
-- **Kick, YouTube and Discord** connections
-- **All ten themes**, and the option to turn off the start-up screen
+- **Integrations** — VTube Studio, Voicemod, Elgato Wave Link, LumiaStream, Pulsoid / HypeRate heart rate, and Last.fm now-playing
+- **Virtual Stream Deck**, global **hotkeys** and **MIDI** control — fire any action from a button, a key combo or a pad
+- **Mobile app** — run the control panel on your phone as a wireless second screen
+- **Voice producer** — hands-free wake-word control that runs offline
+- **Song copyright screening**, **all themes**, white-label **branding**, and more
 
 Want a key? Ask in the [Discord](https://discordapp.com/invite/trixzgaming).
 
@@ -52,7 +63,7 @@ Want a key? Ask in the [Discord](https://discordapp.com/invite/trixzgaming).
 
 1. Download **Trixzbot.exe** from the [latest release](../../releases/latest).
 2. Put it in a folder of its own and double-click it.
-3. Open **Connections** and log in your Twitch bot and streamer accounts.
+3. Open **Connections** and log in your Twitch streamer account (and a bot account if you have one).
 4. That's it — the control panel opens automatically.
 
 No install, no Python needed. Everything saves next to the `.exe`.
@@ -61,7 +72,29 @@ No install, no Python needed. Everything saves next to the `.exe`.
 
 ## Help
 
-The **Help** button (top-right in the app) has guides and answers for every feature. Stuck? Ask in the [Discord](https://discordapp.com/invite/trixzgaming).
+The **Help** and **Wiki** buttons (top-right in the app) have guides and answers for every feature, and the **Variables** page lists every scripting tag with examples. Stuck? Ask in the [Discord](https://discordapp.com/invite/trixzgaming).
+
+## Credits & thanks
+
+Trixzbot connects to the open or public APIs of these projects and services. It is **not affiliated with or endorsed by** any of them, and all trademarks belong to their owners. Huge thanks to the teams and creators who make them — and their APIs — available:
+
+- [Social Stream Ninja](https://socialstream.ninja) — by Steve Seguin — multi-platform chat aggregation
+- [Twitch](https://dev.twitch.tv) — chat, EventSub & Helix API
+- [YouTube](https://developers.google.com/youtube) — live chat via the YouTube Data API
+- [Kick](https://kick.com) — chat & channel API
+- [Discord](https://discord.com/developers) — bots & webhooks
+- [Streamlabs](https://streamlabs.com) & [StreamElements](https://streamelements.com) — donations / tips APIs
+- [OBS Studio](https://obsproject.com) — scene & overlay control via obs-websocket
+- [Aitum Vertical](https://aitum.tv) — vertical-canvas OBS plugin
+- [VTube Studio](https://denchisoft.com) — by DenchiSoft — avatar control API
+- [LumiaStream](https://lumiastream.com) — lights, alerts & scenes
+- [Voicemod](https://www.voicemod.net) — voice-changer API
+- [Elgato Wave Link](https://www.elgato.com/wave-link) — audio mixer API
+- [Pulsoid](https://pulsoid.net) & [HypeRate](https://www.hyperate.io) — heart-rate APIs
+- [Last.fm](https://www.last.fm) — now-playing / scrobbles API
+- [Vosk](https://alphacephei.com/vosk) — by Alpha Cephei — offline speech recognition
+
+Trixzbot talks to these only over their network APIs; it does not bundle or modify their source. If you own one of these projects and would like a credit changed or removed, open an issue or reach us on [Discord](https://discordapp.com/invite/trixzgaming).
 
 ## License
 

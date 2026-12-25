@@ -4,7 +4,7 @@
 
 <h1 align="center">Trixzbot</h1>
 
-<p align="center">An all-in-one stream chatbot for Twitch, Kick, YouTube and Discord — runs on your own PC.</p>
+<p align="center">An all-in-one stream chatbot for Twitch, Kick, YouTube and Discord — runs on your own computer: Windows, macOS or Linux.</p>
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Download the latest version</b></a>
@@ -23,7 +23,7 @@
 
 Trixzbot is one program that replaces a whole shelf of stream tools — chatbot, points economy, games, moderation, alerts, song requests, clips, a Stream Deck and more. It runs on **Twitch out of the box, free**, and everything is managed from one clean local control panel. Your settings, logins and viewers all live on **your own computer** — never on anyone else's server.
 
-- 🖥️ **One app, no install** — a single `.exe`, no Python or setup; everything saves next to it
+- 🖥️ **One app, no install** — a single download for Windows, macOS or Linux; no Python or setup, and everything saves next to it
 - 🔒 **Your data stays yours** — logins and viewer data never leave your PC, with daily automatic backups
 - 🎨 **Looks right everywhere** — a modern control panel with themes, and a display-scale option so it looks the same on a 1080p screen or a 4K one
 - 📱 **Use it from your phone** — run the full panel on your phone over your home Wi-Fi and add it to your home screen
@@ -61,14 +61,19 @@ Want a key? Ask in the [Discord](https://discordapp.com/invite/trixzgaming).
 
 ## Download & run
 
-1. Download **Trixzbot.exe** from the [latest release](../../releases/latest).
-2. Put it in a folder of its own and double-click it.
-3. Open **Connections** and log in your Twitch streamer account (and a bot account if you have one).
-4. That's it — the control panel opens automatically.
+Grab the build for your system from the [latest release](../../releases/latest):
 
-No install, no Python needed. Everything saves next to the `.exe`.
+- **Windows** — download **Trixzbot.exe**, put it in a folder of its own, and double-click it.
+- **macOS** — download **Trixzbot-macos**, then right-click it → **Open** the first time.
+- **Linux** — download **Trixzbot-linux**, then in a terminal run `chmod +x Trixzbot-linux && ./Trixzbot-linux`.
 
-> **Windows SmartScreen** may warn the first time, because the app isn't code-signed. Click **More info → Run anyway**.
+Then open **Connections** and log in your Twitch streamer account (and a bot account if you have one). The control panel opens automatically — in its own window on Windows, or in your default browser on macOS and Linux.
+
+No install and no Python needed; everything saves next to the app.
+
+> **First-launch warning:** on **Windows**, SmartScreen may warn because the app isn't code-signed — click **More info → Run anyway**. On **macOS**, right-click → **Open** once for the same reason.
+>
+> A few Windows-only features (global hotkeys, game input, and Elgato Wave Link) show a "Windows only" note on macOS and Linux.
 
 ## Help
 
@@ -98,4 +103,4 @@ Trixzbot talks to these only over their network APIs; it does not bundle or modi
 
 ## License
 
-Trixzbot is **not** open source. © 2026 Trixz2007. All rights reserved — see [LICENSE](LICENSE). You may download and run Trixzbot.exe for your own stream; you may not copy, resell, or reverse-engineer it.
+Trixzbot is **not** open source. © 2026 Trixz2007. All rights reserved — see [LICENSE](LICENSE). You may download and run Trixzbot for your own stream; you may not copy, resell, or reverse-engineer it.
